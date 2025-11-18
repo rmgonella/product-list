@@ -34,4 +34,4 @@ The application meets all the basic requirements of the proficiency test and inc
 3.  The application will load immediately, and you can start adding products.
 
 ---
-*Developed by Manus AI for proficiency demonstration.*
+*Developed by Rodrigo Marchi Gonella*
